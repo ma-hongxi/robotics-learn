@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "D:\\DevTools\\Miniconda3\\envs\\robotics\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "files.autoSave": "afterDelay",
+  "editor.fontSize": 14,
+  "terminal.integrated.defaultProfile.windows": "PowerShell"
+}
